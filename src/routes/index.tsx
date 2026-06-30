@@ -57,7 +57,7 @@ function Home() {
               className="absolute inset-0 size-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/20 to-transparent" />
-            <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-10 text-white">
+            <div className="relative h-full min-h-[320px] md:min-h-0 flex flex-col justify-end p-6 md:p-10 text-white z-10">
               <span className="font-mono-tight text-[10px] uppercase tracking-widest mb-2 opacity-80">
                 {heroBanner.kicker}
               </span>
@@ -79,7 +79,8 @@ function Home() {
               alt={banners[1].title}
               className="absolute inset-0 size-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
-            <div className="absolute inset-0 bg-linear-to-r from-black/50 to-transparent p-6 md:p-8 flex flex-col justify-center text-white">
+            <div className="absolute inset-0 bg-linear-to-r from-black/50 to-transparent" />
+            <div className="relative h-full min-h-[220px] md:min-h-0 p-6 md:p-8 flex flex-col justify-center text-white z-10">
               <p className="font-mono-tight text-[10px] uppercase tracking-widest opacity-70 mb-1">{banners[1].kicker}</p>
               <h3 className="text-2xl md:text-3xl font-bold">{banners[1].title}</h3>
               <p className="text-sm opacity-80 mt-1">{banners[1].subtitle}</p>
@@ -88,7 +89,7 @@ function Home() {
 
           <Link
             to={banners[2].href}
-            className="relative group overflow-hidden rounded-3xl bg-primary text-primary-foreground p-6 flex flex-col justify-between"
+            className="relative group overflow-hidden rounded-3xl bg-primary text-primary-foreground p-6 flex flex-col justify-between aspect-square md:aspect-auto"
           >
             <div className="font-mono-tight text-3xl font-bold italic">{banners[2].kicker}</div>
             <div>
@@ -100,7 +101,7 @@ function Home() {
 
           <Link
             to={banners[3].href}
-            className="relative group overflow-hidden rounded-3xl bg-foreground text-background p-6 flex flex-col justify-between"
+            className="relative group overflow-hidden rounded-3xl bg-foreground text-background p-6 flex flex-col justify-between aspect-square md:aspect-auto"
           >
             <Sparkles className="size-5 text-accent" />
             <div>
